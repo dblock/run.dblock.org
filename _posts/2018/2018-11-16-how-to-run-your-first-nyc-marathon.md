@@ -19,7 +19,7 @@ I've watched many New York City marathons with a beer at hand, and it has always
 
 The process of getting into the marathon may be slightly different each year. In general, you can enter the NYC marathon in the following ways: charity, lottery, via an international tour operator, a qualifying program or a qualifying time. Next year's information, and a link to enter the lottery, can be found at [www.tcsnycmarathon.org/plan-your-race](https://www.tcsnycmarathon.org/plan-your-race).
 
-Whichever way you get into the marathon, head to [www.nyrr.org](http://www.nyrr.org) and create an account. Get the [NYRR app](https://nyrr.org/app), too. You will receive a code via NYRR or from your charity, or will be able to sign up for the marathon lottery via that website or the app.
+Whichever way you get into the marathon, head to [www.nyrr.org](https://www.nyrr.org) and create an account. Get the [NYRR app](https://www.nyrr.org/get-involved/nyrr-app), too. You will receive a code via NYRR or from your charity, or will be able to sign up for the marathon lottery via that website or the app.
 
 ### Running for Charity
 
@@ -37,7 +37,7 @@ TFK got me into the 12, 15 and 18-mile training runs in summer and fall of the y
 
 ### Running via the 9+1 Program
 
-If you are lucky to live in New York and are fine waiting for another year before running the marathon, commit to the [NYRR 9+1 program](https://www.nyrr.org/join-and-give/become-a-member/run-9-give-1). This involves running at least 9 qualifying races during the year and volunteering for 1 (or giving $1K to charity) to receive guaranteed marathon entry the year after. You can read my post on [how to run a race in NYC](/2018/03/17/how-to-run-a-race-in-nyc-financials-charity.html) for details.
+If you are lucky to live in New York and are fine waiting for another year before running the marathon, commit to the [NYRR 9+1 program](https://web.archive.org/web/20181113215121/https://www.nyrr.org/join-and-give/become-a-member/run-9-give-1). This involves running at least 9 qualifying races during the year and volunteering for 1 (or giving $1K to charity) to receive guaranteed marathon entry the year after. You can read my post on [how to run a race in NYC](/2018/03/17/how-to-run-a-race-in-nyc-financials-charity.html) for details.
 
 I earned my guaranteed spot for next year's 2019 marathon (and a few other races) through this program.
 
@@ -95,7 +95,7 @@ Two days before the marathon I got to run with [Meb Keflezighi](https://www.inst
 
 I highly recommend running a couple of slow miles in Central Park a day or two before the race. The park was packed with visting runners, the marathon finishing line was being prepared and I got super pumped being there. Central park is also incredibly beautiful this time of year.
 
-I did two short 2-3 mile runs, one with TFK two days before the race, and another with my neighbor, a casual and extra slow runner, the day before. I should have signed up for the [Abbott Dash to the Finish Line 5K](https://www.nyrr.org/races-and-events/2018/abbott-dash-to-the-finish-line-5k-and-usatf-5k-championships), a regular NYRR race the day before the marathon.
+I did two short 2-3 mile runs, one with TFK two days before the race, and another with my neighbor, a casual and extra slow runner, the day before. I should have signed up for the Abbott Dash to the Finish Line 5K, a regular NYRR race the day before the marathon.
 
 ## The Race
 
