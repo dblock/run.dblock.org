@@ -19,7 +19,7 @@ I wanted a watch that had GPS, could sync with [Strava](https://www.strava.com),
 
 ### Samsung Gear S3 Fail
 
-It really sounded like [Samsung Gear S3](https://www.amazon.com/Samsung-Frontier-Smartwatch-Bluetooth-SM-R760NDAAXAR/dp/B01M7MDK5S) would fit the bill. It had GPS, could sync data [according to Strava](https://support.strava.com/hc/en-us/articles/218887007-Samsung-Gear-and-Strava), had a [SoundCloud app](https://us.community.samsung.com/t5/Wearable-Tech/What-happened-to-Soundcloud-Pro-for-Gear-S3/td-p/332106), supported [payments](https://www.samsung.com/us/support/answer/ANS00061420/) and had cell service that would [work with messages](https://www.macworld.com/article/3205244/ios/samsung-tizen-smartwatch-iphone-how-to-faq.html) of all kinds. I bought the watch and returned it promptly within 48 hours.
+It really sounded like [Samsung Gear S3](https://www.amazon.com/Samsung-Frontier-Smartwatch-Bluetooth-SM-R760NDAAXAR/dp/B01M7MDK5S) would fit the bill. It had GPS, could sync data [according to Strava](https://web.archive.org/web/20171017022003/https://support.strava.com/hc/en-us/articles/218887007-Samsung-Gear-and-Strava), had a SoundCloud app, supported [payments](https://www.samsung.com/us/support/answer/ANS00061420/) and had cell service that would [work with messages](https://www.macworld.com/article/3205244/ios/samsung-tizen-smartwatch-iphone-how-to-faq.html) of all kinds. I bought the watch and returned it promptly within 48 hours.
 
 Nothing worked with an iPhone. The iOS app was [crippled to a point of being useless](https://www.imore.com/what-know-about-pairing-samsung-gear-s3-iphone). I couldn't sync to Strava because the Samsung Health app on iOS didn't support external applications. I couldn't install Soundcloud Pro because the Gear S3 app on iOS didn't even list paid apps.
 
@@ -77,7 +77,7 @@ I wore the Fitbit at night and got a nice looking sleep tracking chart that brok
 
 #### Why Adidas Edition?
 
-One of my motivations to buy a Fitbit Ionic was because I [wanted to stay on brand](https://weirdrussia.com/2015/01/04/why-is-adidas-so-popular-among-russians).
+One of my motivations to buy a Fitbit Ionic was because I [wanted to stay on brand](https://web.archive.org/web/20190626184703/https://weirdrussia.com/2015/01/04/why-is-adidas-so-popular-among-russians/).
 
 ![]({{ site.url }}/images/posts/2018/2018-06-22-upgrading-to-a-running-watch/watch.jpg)
 

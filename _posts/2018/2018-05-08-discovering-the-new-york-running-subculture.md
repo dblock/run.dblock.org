@@ -7,9 +7,9 @@ tags: [running clubs, motivation, read, y/2018]
 ---
 ### OSR
 
-I realized that I was getting very hungry for reading about running, especially after consuming [Murikami's book](/2018/04/06/what-i-talk-about-when-i-talk-about-running-haruki-murakami.html). In April someone sent me some links and I stumbled upon the [Orchard Street Runners website](http://orchardstreetrunners.com). I read [the entire blog](http://orchardstreetrunners.com/Posts/blog) in one sitting. I've been running in Manhattan traffic since October through the entire length of Broadway in Brooklyn, under the subway, rain or shine - the [OSR Instagram](https://www.instagram.com/orchardstreetrunners) was pure running porn to me. I _knew_ how it felt to run like this! I _knew_ how hard it was and how crazy it looked to others. Then I read about the [OSR30 unsanctioned and unmarked 30 mile race](http://orchardstreetrunners.com/2018osr30flashback) and I couldn't stop thinking about whether I'd ever be able to run something like that. I still _am_ thinking about it. One day.
+I realized that I was getting very hungry for reading about running, especially after consuming [Murikami's book](/2018/04/06/what-i-talk-about-when-i-talk-about-running-haruki-murakami.html). In April someone sent me some links and I stumbled upon the [Orchard Street Runners website](http://orchardstreetrunners.com). I read [the entire blog](https://web.archive.org/web/20181210083044/http://orchardstreetrunners.com/Posts/blog) in one sitting. I've been running in Manhattan traffic since October through the entire length of Broadway in Brooklyn, under the subway, rain or shine - the [OSR Instagram](https://www.instagram.com/orchardstreetrunners) was pure running porn to me. I _knew_ how it felt to run like this! I _knew_ how hard it was and how crazy it looked to others. Then I read about the [OSR30 unsanctioned and unmarked 30 mile race](https://web.archive.org/web/20190825121151/http://orchardstreetrunners.com/2018osr30flashback/) and I couldn't stop thinking about whether I'd ever be able to run something like that. I still _am_ thinking about it. One day.
 
-Joe started OSR, the unofficial running "club" as an attempt to get a girl he liked to run with him in 2010. A group has been running every Tuesday night ever since. His post [What a Tuesday Night Run Feels Like](http://orchardstreetrunners.com/what-a-run-with-you-feels-like-to-me) was very eloquent, almost poetic and very inspiring. I wasn't anywhere as fast as the [majority of OSR](https://www.strava.com/clubs/OrchardStreetRunners) - most regulars seemed to run 6-7 minute miles, but I thought I'd show up for a [Tuesday night run on April 3rd](http://run.dblock.org/2018/04/03/run-5.98mi-43m.html).
+Joe started OSR, the unofficial running "club" as an attempt to get a girl he liked to run with him in 2010. A group has been running every Tuesday night ever since. His post [What a Tuesday Night Run Feels Like](https://web.archive.org/web/20190825120106/http://orchardstreetrunners.com/what-a-run-with-you-feels-like-to-me) was very eloquent, almost poetic and very inspiring. I wasn't anywhere as fast as the majority of OSR - most regulars seemed to run 6-7 minute miles, but I thought I'd show up for a [Tuesday night run on April 3rd](http://run.dblock.org/2018/04/03/run-5.98mi-43m.html).
 
 ![](https://dgtzuqphqg23d.cloudfront.net/pmroVUor8dvMrJnIgj9UBKBZiLdMwmHrgz-lmpA0if4-516x768.jpg)
 
@@ -36,10 +36,10 @@ I am working on bringing my time down to 21 minutes, 6:45 per mile. I'll see you
 I'll collect running links here.
 
 * [Orchard Street Runners](https://www.instagram.com/orchardstreetrunners)
-* [Brooklyn Track Club](http://www.brooklyntrack.club), [@brooklyn_tc](https://www.instagram.com/brooklyn_tc)
+* Brooklyn Track Club, [@brooklyn_tc](https://www.instagram.com/brooklyn_tc)
 * [NYC Bridge Runners, @bridgerunners](https://www.instagram.com/bridgerunners)
 * [The Speed Project](https://thespeedproject.net)
-* [After Miles](https://www.aftermiles.party), [@aftermiles](https://www.instagram.com/aftermiles)
+* [After Miles](https://web.archive.org/web/20180901160004/https://www.aftermiles.party/), [@aftermiles](https://www.instagram.com/aftermiles)
 
 Some people that only post running pics.
 

@@ -20,7 +20,15 @@ link_checker:
     blocked_ttl: 7d
     prune: true
   exclude:
+    domains:
+      # Refuses connections from CI runners, but works in a browser.
+      - klickaud.com
+      # Redirects to nyrr.org.
+      - tcsnycmarathon.org
     urls:
+      # NYRR sends automated requests through a queue-it waiting room that sets a session cookie, which the checker
+      # doesn't keep, so every link is a redirect loop. Excludes www.nyrr.org and nyrr.org, not results.nyrr.org.
+      - '/\Ahttps?:\/\/(www\.)?nyrr\.org(\/|\z)/'
       # Share and edit links on every post, which need an account and answer 429 or a sign-in page.
       - '/\Ahttps:\/\/www\.facebook\.com\/sharer\//'
       - '/\Ahttps:\/\/twitter\.com\/intent\//'
