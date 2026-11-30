@@ -3,9 +3,9 @@ layout: tag
 title: "<8m45s/mi"
 tag: "<8m45s/mi"
 permalink: "/tags/lt8m45s_mi/"
-total_distance: 841.8372955080001
-total_time: 435259.0
-average_heartrate: 157.20727272727262
+total_distance: 844.9787558170001
+total_time: 436879.0
+average_heartrate: 157.1999999999999
 personal_records:
 - label: 1mi
   time: 523.0

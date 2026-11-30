@@ -3,9 +3,9 @@ layout: tag
 title: 3-4 miles
 tag: 3-4 miles
 permalink: "/tags/3-4 miles/"
-total_distance: 936.4332351570008
-total_time: 560883.0
-average_heartrate: 137.7351063829788
+total_distance: 939.5746954660008
+total_time: 562503.0
+average_heartrate: 137.80106007067147
 personal_records:
 - label: 5K
   time: 1350.0

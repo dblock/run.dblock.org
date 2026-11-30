@@ -3,16 +3,16 @@ layout: tag
 title: s/2026/10/adidas adistar 4
 tag: s/2026/10/adidas adistar 4
 permalink: "/tags/s_2026_10_adidas adistar 4/"
-total_distance: 102.08649286199999
-total_time: 61315.0
-average_heartrate: 135.23684210526315
+total_distance: 105.22795317099998
+total_time: 62935.0
+average_heartrate: 136.29500000000002
 personal_records:
 - label: 5K
-  time: 1631.0
-  time_display: '27:11'
-  pace_display: 8:40/mi
-  url: "/2026/10/06/run-3.14mi-27m11s.html"
-  title: Seattle 1
+  time: 1620.0
+  time_display: '27:00'
+  pace_display: 8:36/mi
+  url: "/2026/11/29/run-3.14mi-27m.html"
+  title: Tired 5K
 - label: 10K
   time: 3422.0
   time_display: '57:02'

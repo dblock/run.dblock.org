@@ -3,9 +3,9 @@ layout: tag
 title: Manhattan
 tag: p/manhattan
 permalink: "/tags/p_manhattan/"
-total_distance: 4999.173677672002
-total_time: 2730599.0
-average_heartrate: 148.0109589041095
+total_distance: 5002.3151379810015
+total_time: 2732219.0
+average_heartrate: 148.02243502051974
 personal_records:
 - label: 1mi
   time: 361.0
