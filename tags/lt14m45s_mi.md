@@ -17,6 +17,6 @@ previous_tag:
   key: lt14m30s_mi
   name: "<14m30s/mi"
 next_tag:
-  key: lt28m30s_mi
-  name: "<28m30s/mi"
+  key: lt16m15s_mi
+  name: "<16m15s/mi"
 ---

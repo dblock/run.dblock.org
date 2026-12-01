@@ -7,8 +7,8 @@ total_distance: 1.686522454
 total_time: 1012.0
 average_heartrate: 136.1
 previous_tag:
-  key: lt14m45s_mi
-  name: "<14m45s/mi"
+  key: lt16m15s_mi
+  name: "<16m15s/mi"
 next_tag:
   key: adidas
   name: adidas

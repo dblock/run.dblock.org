@@ -1,0 +1,210 @@
+{
+  "id": 21177419012,
+  "external_id": "garmin_ping_665035974459",
+  "upload_id": 22348169817,
+  "athlete": {
+    "id": 26462176,
+    "resource_state": 1,
+    "firstname": null,
+    "lastname": null
+  },
+  "name": "Morning Run",
+  "distance": 3.3,
+  "moving_time": 2,
+  "elapsed_time": 2,
+  "average_speed": 1.65,
+  "total_elevation_gain": 0,
+  "elev_high": 125.6,
+  "elev_low": 125.2,
+  "sport_type": "Run",
+  "start_date": "2026-11-30 14:16:08 UTC",
+  "start_date_local": "2026-11-30 09:16:08 UTC",
+  "timezone": "(GMT-05:00) America/New_York",
+  "start_latlng": [],
+  "end_latlng": [],
+  "achievement_count": 0,
+  "kudos_count": 0,
+  "comment_count": 0,
+  "athlete_count": 1,
+  "photo_count": 0,
+  "total_photo_count": 0,
+  "map": {
+    "id": "a21177419012",
+    "summary_polyline": "",
+    "resource_state": 3,
+    "polyline": ""
+  },
+  "trainer": true,
+  "commute": false,
+  "manual": false,
+  "private": false,
+  "flagged": false,
+  "workout_type": null,
+  "upload_id_str": "22348169817",
+  "max_speed": 0.85,
+  "has_kudoed": false,
+  "hide_from_home": false,
+  "gear_id": "g34245795",
+  "kilojoules": null,
+  "average_watts": null,
+  "device_watts": null,
+  "max_watts": null,
+  "weighted_average_watts": null,
+  "description": null,
+  "photos": {
+    "count": 0,
+    "use_primary_photo": null,
+    "primary": null
+  },
+  "gear": {
+    "id": "g34245795",
+    "resource_state": 2,
+    "primary": false,
+    "name": "Adidas Adistar 4",
+    "distance": 169352,
+    "nickname": "",
+    "retired": false,
+    "converted_distance": 105.2
+  },
+  "calories": 0.0,
+  "segment_efforts": [],
+  "device_name": "Garmin Forerunner 945",
+  "embed_token": "162566b08cb891e95e4a61f08a53c4334b5b85c7",
+  "splits_metric": [
+    {
+      "average_speed": 1.65,
+      "distance": 3.3,
+      "elapsed_time": 2,
+      "elevation_difference": 0.4,
+      "pace_zone": 1,
+      "moving_time": 2,
+      "split": 1,
+      "average_grade_adjusted_speed": 1.65,
+      "average_heartrate": 113.0
+    }
+  ],
+  "splits_standard": [
+    {
+      "average_speed": 1.65,
+      "distance": 3.3,
+      "elapsed_time": 2,
+      "elevation_difference": 0.4,
+      "pace_zone": 1,
+      "moving_time": 2,
+      "split": 1,
+      "average_grade_adjusted_speed": 1.65,
+      "average_heartrate": 113.0
+    }
+  ],
+  "laps": [
+    {
+      "id": 75535248569,
+      "activity": {
+        "id": 21177419012,
+        "resource_state": 1,
+        "visibility": "everyone"
+      },
+      "athlete": {
+        "id": 26462176,
+        "resource_state": 1,
+        "firstname": null,
+        "lastname": null
+      },
+      "average_cadence": 0.0,
+      "average_speed": 1.65,
+      "distance": 3.3,
+      "moving_time": 2,
+      "elapsed_time": 2,
+      "start_index": 0,
+      "end_index": 1,
+      "lap_index": 0,
+      "max_speed": 0.85,
+      "name": "Lap 0",
+      "pace_zone": 1,
+      "split": 0,
+      "start_date": "2026-11-30 14:16:08 UTC",
+      "start_date_local": "2026-11-30 09:16:08 UTC",
+      "total_elevation_gain": 0,
+      "resource_state": 2,
+      "device_watts": false,
+      "average_watts": null,
+      "average_heartrate": 113.0,
+      "max_heartrate": 113.0
+    }
+  ],
+  "best_efforts": [],
+  "resource_state": 3,
+  "utc_offset": -18000.0,
+  "location_city": null,
+  "location_state": null,
+  "location_country": null,
+  "visibility": "everyone",
+  "average_temp": 23,
+  "has_heartrate": true,
+  "average_heartrate": 113.0,
+  "max_heartrate": 113.0,
+  "heartrate_opt_out": false,
+  "display_hide_heartrate_option": true,
+  "from_accepted_tag": false,
+  "pr_count": 0,
+  "suffer_score": 0.0,
+  "perceived_exertion": null,
+  "prefer_perceived_exertion": null,
+  "stats_visibility": [
+    {
+      "type": "heart_rate",
+      "visibility": "everyone"
+    },
+    {
+      "type": "pace",
+      "visibility": "everyone"
+    },
+    {
+      "type": "power",
+      "visibility": "everyone"
+    },
+    {
+      "type": "speed",
+      "visibility": "everyone"
+    },
+    {
+      "type": "calories",
+      "visibility": "everyone"
+    },
+    {
+      "type": "weight_lifted",
+      "visibility": "everyone"
+    }
+  ],
+  "available_zones": [
+    "heartrate",
+    "pace"
+  ],
+  "similar_activities": {
+    "average_speed": 0,
+    "resource_state": 2,
+    "effort_count": 0,
+    "frequency_milestone": null,
+    "max_average_speed": 0,
+    "mid_average_speed": 0,
+    "min_average_speed": 0,
+    "mid_speed": null,
+    "min_speed": null,
+    "speeds": null,
+    "trend": {
+      "speeds": [],
+      "current_activity_index": null,
+      "min_speed": 0,
+      "mid_speed": 0,
+      "max_speed": 0,
+      "direction": 0
+    },
+    "pr_rank": null
+  },
+  "average_cadence": null,
+  "highlighted_kudosers": null,
+  "segment_leaderboard_opt_out": null,
+  "leaderboard_opt_out": null,
+  "workout_type": null,
+  "activity_photos": []
+}
