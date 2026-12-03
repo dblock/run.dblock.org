@@ -3,16 +3,16 @@ layout: tag
 title: "<10m45s/mi"
 tag: "<10m45s/mi"
 permalink: "/tags/lt10m45s_mi/"
-total_distance: 112.879689762
-total_time: 71510.0
-average_heartrate: 133.61739130434782
+total_distance: 115.996419545
+total_time: 73486.0
+average_heartrate: 133.04166666666666
 personal_records:
 - label: 5K
-  time: 1978.0
-  time_display: '32:58'
-  pace_display: 10:31/mi
-  url: "/2026/03/26/run-3.14mi-32m58s.html"
-  title: Run with G 8
+  time: 1976.0
+  time_display: '32:56'
+  pace_display: 10:34/mi
+  url: "/2026/12/02/run-3.12mi-32m56s.html"
+  title: Run with G 49
 - label: 4mi
   time: 2586.0
   time_display: '43:06'
