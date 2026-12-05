@@ -20,4 +20,4 @@ jobs:
     with:
       # Pull requests only check the pages they change, and only fail on dead links that aren't already dead on
       # gh-pages; other runs fail on every dead link (the defaults).
-      ruby-version: '3.4.12'
+      ruby-version: '3.4.13'
