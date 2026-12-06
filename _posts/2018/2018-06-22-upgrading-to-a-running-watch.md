@@ -37,7 +37,7 @@ Setup and the firmware upgrade were pretty slow, but worked. The watch found my 
 
 I wanted either [di.fm](https://www.di.fm) or long tracks from [Soundcloud](https://soundcloud.com/stream). I learned that to sync music with the Ionic you needed a computer, which was odd but survivable. I [downloaded](https://www.klickaud.com) some SoundCloud tracks onto my laptop and spent a while looking for a way to just copy MP3 files to the watch. The process is actually much more bizarre as the Ionic Mac app only syncs iTunes playlists with the watch, so I had to add the MP3s to iTunes, then choose which playlists to sync. That worked well, albeit slowly.
 
-The watch easily connected to my bluetooth headphones and plays music. It will cut off often for a split second, and will cut off a lot in a crowded race if you wear it on the opposite hand of your bluetooth headphones receiver. See [this post](https://community.fitbit.com/t5/Ionic/Abysmal-Bluetooth-Range/m-p/3012393) for details.
+The watch easily connected to my bluetooth headphones and plays music. It will cut off often for a split second, and will cut off a lot in a crowded race if you wear it on the opposite hand of your bluetooth headphones receiver. There was an "Abysmal Bluetooth Range" thread in the Fitbit community about this, but Fitbit shut down its community forums and the Internet Archive doesn't have a copy.
 
 ![]({{ site.url }}/images/posts/2018/2018-06-22-upgrading-to-a-running-watch/music.jpg)
 
@@ -47,7 +47,7 @@ I went running with OSR on Tuesday and started a warm-up run from home. The watc
 
 ![]({{ site.url }}/images/posts/2018/2018-06-22-upgrading-to-a-running-watch/run.jpg)
 
-I later learned that GPS had a cold start and needed to download some local satellite data. This took 15 minutes in the dense New York city. The watch then acquired GPS in about 30 seconds to a minute, which is still too slow. Worse, Ionic's GPS failed at around 7-10 miles every other time and wouldn't restart. See [this post](https://community.fitbit.com/t5/Ionic/GPS-dies-at-around-7-10-miles-consistently/m-p/2967988).
+I later learned that GPS had a cold start and needed to download some local satellite data. This took 15 minutes in the dense New York city. The watch then acquired GPS in about 30 seconds to a minute, which is still too slow. Worse, Ionic's GPS failed at around 7-10 miles every other time and wouldn't restart. There was a "GPS dies at around 7-10 miles consistently" thread in the Fitbit community about this, but it's gone with the forums too.
 
 #### Strava
 
@@ -85,10 +85,12 @@ One of my motivations to buy a Fitbit Ionic was because I [wanted to stay on bra
 
 Here's a summary of why you never want a Fitbit Ionic.
 
-* My Ionic's GPS died consistently at 7-10 miles. The only workaround was to restart your run. See [this post](https://community.fitbit.com/t5/Ionic/GPS-dies-at-around-7-10-miles-consistently/m-p/2967988) and [this post](https://community.fitbit.com/t5/Ionic/Ionic-losing-GPS-connection-during-activity/m-p/3043253) with dozens of people complaining. While Fitbit support recommended restarting the watch before each run, it didn't fix anything.
-* Bluetooth range was horrible and wearing the watch of my left hand worked extremely poorly, constantly cutting out and glitching, with a pair of bluetooth headphones with a receiver in the right ear. See [this post](https://community.fitbit.com/t5/Ionic/Abysmal-Bluetooth-Range/m-p/3012393). Fitbit support recommended wearing the watch on the right hand.
-* Fitbit never fixed a single of my issues, but was creating a ton of new ones. Firmware updates were bricking watches and frustrated lots of users. See [this post about the 32.12.19 firmware release](https://community.fitbit.com/t5/Ionic/Fitbit-OS-2-2-Ionic-Firmware-Release-32-12-19/m-p/3030841). Fitbit support recommended doing a factory reset to recover from a failed firmware upgrade, which seemsed to brick more Ionics that they won't pay for. I always waited a week or two to upgrade.
-* Fitbit did some pretty shitty things like renaming [this community thread](https://community.fitbit.com/t5/Ionic/Feedback-about-Fitbit-Ionic/m-p/4468530/highlight/true#M137193) from "Would you buy a Fitbit Ionic again?" to "Feedback on a Fitbit Ionic".
+* My Ionic's GPS died consistently at 7-10 miles. The only workaround was to restart your run. There were "GPS dies at around 7-10 miles consistently" and "Ionic losing GPS connection during activity" threads in the Fitbit community, with dozens of people complaining. While Fitbit support recommended restarting the watch before each run, it didn't fix anything.
+* Bluetooth range was horrible and wearing the watch of my left hand worked extremely poorly, constantly cutting out and glitching, with a pair of bluetooth headphones with a receiver in the right ear. There was an "Abysmal Bluetooth Range" thread in the Fitbit community about this. Fitbit support recommended wearing the watch on the right hand.
+* Fitbit never fixed a single of my issues, but was creating a ton of new ones. Firmware updates were bricking watches and frustrated lots of users. See [this post about the 32.12.19 firmware release](https://web.archive.org/web/20191102205053/https://community.fitbit.com/t5/Ionic/Fitbit-OS-2-2-Ionic-Firmware-Release-32-12-19/m-p/2986373). Fitbit support recommended doing a factory reset to recover from a failed firmware upgrade, which seemsed to brick more Ionics that they won't pay for. I always waited a week or two to upgrade.
+* Fitbit did some pretty shitty things like renaming a community thread from "Would you buy a Fitbit Ionic again?" to "Feedback on a Fitbit Ionic".
+
+*Fitbit has since shut down its community forums and the Internet Archive doesn't have a copy of most of these threads, so their links have been removed.*
 
 ### Apple iWatch
 
