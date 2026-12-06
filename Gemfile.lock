@@ -72,7 +72,7 @@ GEM
     google-protobuf (4.36.2-x86_64-linux-musl)
       bigdecimal
       rake (~> 13.3)
-    hashie (5.2.0)
+    hashie (6.0.0)
       logger
     http_parser.rb (0.8.1)
     httparty (0.24.4)
