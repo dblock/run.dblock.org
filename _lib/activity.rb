@@ -3,7 +3,7 @@
 module Strava
   module Models
     class DetailedActivity < Strava::Models::Response
-      property :workout_type, from: 'workout_type', with: lambda { |data|
+      property 'workout_type', transform_with: lambda { |data|
         case data
         when 1, 'race' then 'race'
         when 2, 'long run' then 'long run'
