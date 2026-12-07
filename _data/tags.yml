@@ -10,7 +10,7 @@
   count: 28
 3-4 miles:
   name: 3-4 miles
-  count: 296
+  count: 297
 4-5 miles:
   name: 4-5 miles
   count: 141
@@ -136,7 +136,7 @@ lt10m45s_mi:
   count: 25
 lt11m00s_mi:
   name: "<11m00s/mi"
-  count: 18
+  count: 19
 lt11m15s_mi:
   name: "<11m15s/mi"
   count: 14
@@ -190,7 +190,7 @@ lt28m30s_mi:
   count: 1
 adidas:
   name: adidas
-  count: 959
+  count: 960
 apps:
   name: apps
   count: 1
@@ -208,7 +208,7 @@ fitbit:
   count: 168
 garmin:
   name: garmin
-  count: 774
+  count: 775
 gear:
   name: gear
   count: 2
@@ -403,7 +403,7 @@ p_madrid:
   count: 3
 p_manhattan:
   name: p/manhattan
-  count: 799
+  count: 800
 p_medellin:
   name: p/medellin
   count: 10
@@ -436,7 +436,7 @@ p_new-orleans:
   count: 3
 p_new-york:
   name: p/new-york
-  count: 836
+  count: 837
 p_ocean-beach:
   name: p/ocean-beach
   count: 9
@@ -550,7 +550,7 @@ p_united-kingdom:
   count: 2
 p_united-states:
   name: p/united-states
-  count: 916
+  count: 917
 p_urca:
   name: p/urca
   count: 5
@@ -577,7 +577,7 @@ running clubs:
   count: 1
 runs:
   name: runs
-  count: 1033
+  count: 1034
 s_2017_10_adidas supernova glide boost adidas blue:
   name: s/2017/10/adidas supernova glide boost adidas blue
   count: 82
@@ -631,7 +631,7 @@ s_2026_06_adidas evo sl lightstrike pro:
   count: 1
 s_2026_10_adidas adistar 4:
   name: s/2026/10/adidas adistar 4
-  count: 22
+  count: 23
 slack:
   name: slack
   count: 1
@@ -667,7 +667,7 @@ w_isaac:
   count: 1
 w_milla:
   name: w/milla
-  count: 80
+  count: 81
 w_p:
   name: w/p
   count: 1
@@ -703,7 +703,7 @@ y_2025:
   count: 156
 y_2026:
   name: y/2026
-  count: 112
+  count: 113
 μ110-115 bpm:
   name: μ110-115 bpm
   count: 1
@@ -730,7 +730,7 @@ y_2026:
   count: 39
 μ150-155 bpm:
   name: μ150-155 bpm
-  count: 30
+  count: 31
 μ155-160 bpm:
   name: μ155-160 bpm
   count: 52
@@ -781,7 +781,7 @@ y_2026:
   count: 37
 "→130-135 bpm":
   name: "→130-135 bpm"
-  count: 56
+  count: 57
 "→135-140 bpm":
   name: "→135-140 bpm"
   count: 70

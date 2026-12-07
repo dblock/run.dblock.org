@@ -3,9 +3,9 @@ layout: tag
 title: United States
 tag: p/united-states
 permalink: "/tags/p_united-states/"
-total_distance: 5829.731678529
-total_time: 3187533.0
-average_heartrate: 148.64711538461523
+total_distance: 5832.841759653001
+total_time: 3189579.0
+average_heartrate: 148.62617046818713
 personal_records:
 - label: 1mi
   time: 361.0

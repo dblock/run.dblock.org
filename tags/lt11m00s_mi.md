@@ -3,9 +3,9 @@ layout: tag
 title: "<11m00s/mi"
 tag: "<11m00s/mi"
 permalink: "/tags/lt11m00s_mi/"
-total_distance: 86.69888618200001
-total_time: 56606.0
-average_heartrate: 129.83888888888887
+total_distance: 89.80896730600001
+total_time: 58652.0
+average_heartrate: 129.91052631578947
 personal_records:
 - label: 5K
   time: 2013.0

@@ -39,7 +39,7 @@
   "manual": false,
   "private": false,
   "flagged": false,
-  "workout_type": 0,
+  "workout_type": null,
   "upload_id_str": "22373394691",
   "max_speed": 9.033,
   "has_kudoed": false,
@@ -70,10 +70,10 @@
     "resource_state": 2,
     "primary": false,
     "name": "Adidas Adistar 4",
-    "distance": 174364,
+    "distance": 179369,
     "nickname": "",
     "retired": false,
-    "converted_distance": 108.3
+    "converted_distance": 111.5
   },
   "calories": 346.0,
   "segment_efforts": [
@@ -944,7 +944,6 @@
   "highlighted_kudosers": null,
   "segment_leaderboard_opt_out": null,
   "leaderboard_opt_out": null,
-  "workout_type": null,
   "activity_photos": [
     {
       "unique_id": "91A5F866-C3BB-4F43-91D6-CB82EE4F7A28",
