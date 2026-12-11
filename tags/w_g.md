@@ -3,9 +3,9 @@ layout: tag
 title: w/g
 tag: w/g
 permalink: "/tags/w_g/"
-total_distance: 212.77740679900006
-total_time: 134990.0
-average_heartrate: 127.11020408163265
+total_distance: 215.91339905200007
+total_time: 136890.0
+average_heartrate: 127.16799999999999
 personal_records:
 - label: 5K
   time: 1759.0

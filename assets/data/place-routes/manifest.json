@@ -4,9 +4,9 @@
   "detail_zoom": 12,
   "grid_size_meters": 50,
   "minimum_activities": 3,
-  "activity_count": 1027,
+  "activity_count": 1028,
   "maximum": 321,
-  "segment_count": 15455,
+  "segment_count": 15456,
   "tiles": [
     "2622/5719",
     "2622/5720",

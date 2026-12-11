@@ -3,9 +3,9 @@ layout: tag
 title: adidas
 tag: adidas
 permalink: "/tags/adidas/"
-total_distance: 6055.418233488999
-total_time: 3320357.0
-average_heartrate: 148.4444700460828
+total_distance: 6058.554225741999
+total_time: 3322257.0
+average_heartrate: 148.42324510932093
 personal_records:
 - label: 1mi
   time: 361.0
