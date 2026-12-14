@@ -3,9 +3,9 @@ layout: tag
 title: w/milla
 tag: w/milla
 permalink: "/tags/w_milla/"
-total_distance: 284.73627811499995
-total_time: 202823.0
-average_heartrate: 121.30617283950616
+total_distance: 287.872083957
+total_time: 204866.0
+average_heartrate: 121.39390243902439
 personal_records:
 - label: 1mi
   time: 769.0
