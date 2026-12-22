@@ -3,9 +3,9 @@ layout: tag
 title: s/2026/10/adidas adistar 4
 tag: s/2026/10/adidas adistar 4
 permalink: "/tags/s_2026_10_adidas adistar 4/"
-total_distance: 117.72861269399998
-total_time: 70902.0
-average_heartrate: 133.936
+total_distance: 119.40656024199998
+total_time: 71912.0
+average_heartrate: 133.69230769230768
 personal_records:
 - label: 5K
   time: 1620.0

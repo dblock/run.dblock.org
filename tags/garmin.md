@@ -3,9 +3,9 @@ layout: tag
 title: garmin
 tag: garmin
 permalink: "/tags/garmin/"
-total_distance: 4755.478266686996
-total_time: 2680392.0
-average_heartrate: 145.68389175257718
+total_distance: 4757.156214234996
+total_time: 2681402.0
+average_heartrate: 145.66061776061764
 personal_records:
 - label: 1mi
   time: 361.0
