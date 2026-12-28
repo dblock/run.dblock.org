@@ -3,9 +3,9 @@ layout: tag
 title: runs
 tag: runs
 permalink: "/tags/runs/"
-total_distance: 6431.772721938996
-total_time: 3523177.0
-average_heartrate: 148.61691489361687
+total_distance: 6434.912815233996
+total_time: 3525232.0
+average_heartrate: 148.59394261424
 personal_records:
 - label: 1mi
   time: 361.0
