@@ -13,7 +13,7 @@
   count: 300
 4-5 miles:
   name: 4-5 miles
-  count: 141
+  count: 142
 5-6 miles:
   name: 5-6 miles
   count: 123
@@ -127,7 +127,7 @@ lt10m00s_mi:
   count: 46
 lt10m15s_mi:
   name: "<10m15s/mi"
-  count: 34
+  count: 35
 lt10m30s_mi:
   name: "<10m30s/mi"
   count: 28
@@ -190,7 +190,7 @@ lt28m30s_mi:
   count: 1
 adidas:
   name: adidas
-  count: 964
+  count: 965
 apps:
   name: apps
   count: 1
@@ -208,7 +208,7 @@ fitbit:
   count: 168
 garmin:
   name: garmin
-  count: 779
+  count: 780
 gear:
   name: gear
   count: 2
@@ -403,7 +403,7 @@ p_madrid:
   count: 3
 p_manhattan:
   name: p/manhattan
-  count: 804
+  count: 805
 p_medellin:
   name: p/medellin
   count: 10
@@ -436,7 +436,7 @@ p_new-orleans:
   count: 3
 p_new-york:
   name: p/new-york
-  count: 841
+  count: 842
 p_ocean-beach:
   name: p/ocean-beach
   count: 9
@@ -550,7 +550,7 @@ p_united-kingdom:
   count: 2
 p_united-states:
   name: p/united-states
-  count: 921
+  count: 922
 p_urca:
   name: p/urca
   count: 5
@@ -568,7 +568,7 @@ p_zurich-zurich:
   count: 1
 races:
   name: races
-  count: 95
+  count: 96
 read:
   name: read
   count: 12
@@ -577,7 +577,7 @@ running clubs:
   count: 1
 runs:
   name: runs
-  count: 1038
+  count: 1039
 s_2017_10_adidas supernova glide boost adidas blue:
   name: s/2017/10/adidas supernova glide boost adidas blue
   count: 82
@@ -631,7 +631,7 @@ s_2026_06_adidas evo sl lightstrike pro:
   count: 1
 s_2026_10_adidas adistar 4:
   name: s/2026/10/adidas adistar 4
-  count: 27
+  count: 28
 slack:
   name: slack
   count: 1
@@ -658,7 +658,7 @@ w_dimitri:
   count: 1
 w_g:
   name: w/g
-  count: 53
+  count: 54
 w_ilan:
   name: w/ilan
   count: 97
@@ -704,6 +704,9 @@ y_2025:
 y_2026:
   name: y/2026
   count: 117
+y_2027:
+  name: y/2027
+  count: 1
 μ110-115 bpm:
   name: μ110-115 bpm
   count: 1
@@ -739,7 +742,7 @@ y_2026:
   count: 80
 μ165-170 bpm:
   name: μ165-170 bpm
-  count: 112
+  count: 113
 μ170-175 bpm:
   name: μ170-175 bpm
   count: 139
@@ -787,7 +790,7 @@ y_2026:
   count: 70
 "→140-145 bpm":
   name: "→140-145 bpm"
-  count: 88
+  count: 89
 "→145-150 bpm":
   name: "→145-150 bpm"
   count: 108

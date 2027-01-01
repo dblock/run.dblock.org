@@ -3,9 +3,9 @@ layout: tag
 title: races
 tag: races
 permalink: "/tags/races/"
-total_distance: 880.6759652210002
-total_time: 457891.0
-average_heartrate: 163.94556962025317
+total_distance: 884.7832830580002
+total_time: 460411.0
+average_heartrate: 163.67125000000001
 personal_records:
 - label: 1mi
   time: 361.0

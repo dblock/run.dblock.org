@@ -3,9 +3,9 @@ layout: tag
 title: New York
 tag: p/new-york
 permalink: "/tags/p_new-york/"
-total_distance: 5335.870841434001
-total_time: 2904898.0
-average_heartrate: 148.45807291666657
+total_distance: 5339.978159271001
+total_time: 2907418.0
+average_heartrate: 148.44967490247063
 personal_records:
 - label: 1mi
   time: 361.0

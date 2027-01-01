@@ -3,9 +3,9 @@ layout: tag
 title: "<10m15s/mi"
 tag: "<10m15s/mi"
 permalink: "/tags/lt10m15s_mi/"
-total_distance: 176.722412549
-total_time: 107585.0
-average_heartrate: 135.92058823529413
+total_distance: 180.82973038600002
+total_time: 110105.0
+average_heartrate: 136.09428571428572
 personal_records:
 - label: 1mi
   time: 605.0

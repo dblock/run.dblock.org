@@ -3,9 +3,9 @@ layout: tag
 title: 4-5 miles
 tag: 4-5 miles
 permalink: "/tags/4-5 miles/"
-total_distance: 595.3820696680001
-total_time: 326104.0
-average_heartrate: 150.16615384615386
+total_distance: 599.4893875050001
+total_time: 328624.0
+average_heartrate: 150.10381679389315
 personal_records:
 - label: 4mi
   time: 1700.0
